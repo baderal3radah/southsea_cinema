@@ -53,7 +53,7 @@ class _MovieListingState extends State<MovieListing> {
                     _bookingMessage = "Tickets Added";
                   },
                   child: Text("Add to order")),
-              Text(" booking message $_bookingMessage")
+              Text("Booking message $_bookingMessage")
             ],
           )),
     );
