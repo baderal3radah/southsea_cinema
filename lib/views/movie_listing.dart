@@ -15,7 +15,17 @@ class MovieListing extends StatelessWidget {
         elevation: 0,
       ),
       drawer: const NavDrawer(),
-      body: const SizedBox.shrink(),
+      body: Container(
+          color: cinemaBrand,
+          padding: EdgeInsets.all(20),
+          child: Column(
+            children: [
+              Text(
+                "intersteller",
+                style: TextStyle(fontSize: 32),
+              )
+            ],
+          )),
     );
   }
 }
