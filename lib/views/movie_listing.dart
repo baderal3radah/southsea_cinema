@@ -50,10 +50,12 @@ class _MovieListingState extends State<MovieListing> {
               ),
               ElevatedButton(
                   onPressed: () {
-                    _bookingMessage = "Tickets Added";
+                    setState(() {
+                      _bookingMessage = "Tickets Added";
+                    });
                   },
                   child: Text("Add to order")),
-              Text("Booking message $_bookingMessage")
+              Text("$_bookingMessage you booked $_ticketQuantity tickets")
             ],
           )),
     );
