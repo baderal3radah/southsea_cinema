@@ -23,7 +23,13 @@ class MovieListing extends StatelessWidget {
               Text(
                 "intersteller",
                 style: TextStyle(fontSize: 32),
-              )
+              ),
+              Text("1st December 2026"),
+              ElevatedButton(
+                  onPressed: () {
+                    print(" Add to order");
+                  },
+                  child: Text("Add to order"))
             ],
           )),
     );
