@@ -11,6 +11,7 @@ class MovieListing extends StatefulWidget {
 
 class _MovieListingState extends State<MovieListing> {
   int _ticketQuantity = 0;
+  String _bookingMessage = "";
 
   @override
   Widget build(BuildContext context) {
@@ -37,7 +38,6 @@ class _MovieListingState extends State<MovieListing> {
                 onSelected: (int? value) {
                   if (value != null) {
                     _ticketQuantity = value;
-                    print("Tickts selectd: $_ticketQuantity");
                   }
                 },
                 dropdownMenuEntries: [
@@ -50,9 +50,10 @@ class _MovieListingState extends State<MovieListing> {
               ),
               ElevatedButton(
                   onPressed: () {
-                    print(" Add to order");
+                    _bookingMessage = "Tickets Added";
                   },
-                  child: Text("Add to order"))
+                  child: Text("Add to order")),
+              Text(" booking message $_bookingMessage")
             ],
           )),
     );
